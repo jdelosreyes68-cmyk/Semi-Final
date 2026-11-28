@@ -1,0 +1,41 @@
+/* AMWS Conservation Analytics — custom theme */
+:root { --forest:#155e48; --deep:#103d34; --mint:#dff3e9; --lime:#b8df87; --sand:#f6f5ef; --ink:#19332c; }
+.stApp { background: radial-gradient(ellipse at 10% 0%, #e8f5ed 0, transparent 32%), #f7f8f5; color:var(--ink); }
+[data-testid="stHeader"] { background:transparent; }
+.block-container { padding-top:1.4rem; padding-bottom:3rem; max-width:1450px; }
+[data-testid="stSidebar"] { background:linear-gradient(180deg,#103d34 0%,#155e48 55%,#1a7056 100%); }
+[data-testid="stSidebar"] * { color:#f4fff8 !important; }
+[data-testid="stSidebar"] [data-testid="stFileUploader"] { background:rgba(255,255,255,.10); padding:12px; border:1px dashed rgba(255,255,255,.45); border-radius:14px; }
+[data-testid="stSidebar"] [data-testid="stRadio"] label { padding:7px 9px; border-radius:9px; }
+[data-testid="stSidebar"] [data-testid="stRadio"] label:hover { background:rgba(255,255,255,.13); }
+.sidebar-brand { display:flex; align-items:center; gap:12px; padding:16px 8px 20px; border-bottom:1px solid rgba(255,255,255,.25); margin-bottom:12px; }
+.sidebar-brand span { font-size:28px; }
+.sidebar-brand strong { display:block; font-size:14px; letter-spacing:1px; }
+.sidebar-brand small { opacity:.78; font-size:12px; }
+.sidebar-foot { margin-top:26px; padding:14px; border-radius:14px; background:rgba(255,255,255,.1); font-size:12px; line-height:1.6; }
+.hero { background:linear-gradient(120deg,#103d34,#17684f 60%,#318567); color:#fff; padding:30px 34px; border-radius:24px; margin:0 0 28px; box-shadow:0 14px 32px rgba(21,94,72,.18); position:relative; overflow:hidden; }
+.hero:after { content:'🌿'; position:absolute; right:5%; bottom:-30px; font-size:130px; opacity:.11; transform:rotate(-20deg); }
+.hero-kicker { letter-spacing:2px; font-size:11px; font-weight:800; opacity:.75; }
+.hero h1 { color:#fff; font-size:clamp(26px,3vw,40px); font-weight:800; margin:9px 0 6px; }
+.hero h1 span { color:#bce7a1; }
+.hero p { margin:0; color:#e4f4e9; font-size:16px; }
+.hero-location { margin-top:14px; font-size:12px; opacity:.8; }
+h2,h3 { color:#174e3e; }
+[data-testid="stMetric"] { background:#fff; border:1px solid #e2ece5; border-radius:17px; padding:16px 18px; box-shadow:0 5px 15px rgba(20,60,45,.05); }
+[data-testid="stMetricLabel"] { color:#5b7569; }
+[data-testid="stMetricValue"] { color:#155e48; font-weight:800; }
+[data-testid="stVerticalBlock"] > [data-testid="stHorizontalBlock"] { gap:1rem; }
+.stTabs [data-baseweb="tab"] { background:#edf4ef; border-radius:12px 12px 0 0; }
+.stTabs [aria-selected="true"] { color:#155e48 !important; border-bottom-color:#155e48 !important; }
+[data-testid="stDataFrame"] { border:1px solid #e1e9e3; border-radius:14px; overflow:hidden; }
+.stDownloadButton button, .stButton button { border-radius:12px; border:0; background:linear-gradient(120deg,#155e48,#238061); color:white; font-weight:700; transition:all .2s ease; }
+.stDownloadButton button:hover, .stButton button:hover { color:white; transform:translateY(-1px); box-shadow:0 7px 16px rgba(21,94,72,.18); }
+[data-testid="stAlert"] { border-radius:14px; }
+.empty-state { text-align:center; padding:40px 22px; background:linear-gradient(135deg,#fff,#edf6f0); border:1px solid #dcece1; border-radius:24px; margin:20px 0 25px; }
+.empty-icon { font-size:52px; }
+.empty-state h2 { margin:.4em 0; color:#155e48; }
+.empty-state p { color:#50695d; }
+.empty-note { display:inline-block; background:#e0f2e6; color:#245c45; padding:9px 15px; border-radius:20px; font-size:13px; }
+[data-testid="stExpander"] { border-radius:14px; border:1px solid #e2ece5; background:#fff; }
+hr { border-color:#dce8df; }
+@media (max-width:800px) { .hero { padding:23px; border-radius:18px; } .hero:after { font-size:80px; } }
